@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://resources-9t0hcw.salamcuanwin.cfd/sitemap.xml
